@@ -1,8 +1,8 @@
-<!-- 1. Animated Waving Header Banner -->
+<!-- Animated Waving Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=180&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Anubhav&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Designing%20digital%20logic%20today%2C%20building%20silicon%20tomorrow.&descSize=16&descAlignY=60&descColor=E0F2FE" width="100%" />
 
 <div align="center">
-  <!-- 2. High-Contrast Dynamic Typing Subtitle -->
+  <!-- High-Contrast Dynamic Typing Subtitle -->
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=0284C7&center=true&vCenter=true&width=800&lines=ECE+(VLSI)+Undergrad+%40+NMIT+Bangalore;Designing+RTL+Logic+%26+FPGA+Prototypes;Pairing+Hardware+with+Interactive+3D+Sims" alt="Typing Subtitle" />
 
   <br/>
@@ -23,7 +23,7 @@
 
 <img src="https://img.shields.io/badge/⚡_ABOUT_ME-0F172A?style=for-the-badge" alt="About Me" />
 
-<!-- 3. Animated Terminal Status Ticker -->
+<!-- Animated Terminal Status Ticker -->
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3000&pause=1200&color=38BDF8&background=0F172A&center=false&vCenter=true&width=680&height=36&lines=+%E2%9A%A1+Currently+Building%3A+32-Bit+Processor+on+FPGA+(Verilog+%2B+ASM);+%F0%9F%94%AC+Simulating%3A+RTL+Testbenches+%26+Interactive+3D+Hardware+Twins;+%F0%9F%9B%A0%EF%B8%8F+Workflow%3A+VS+Code+%E2%86%92+GTKWave+%E2%86%92+KiCad+%E2%86%92+Tang+Nano+9K" alt="Live Status Ticker" />
 </p>
@@ -35,29 +35,27 @@
 - 🛠️ **Core Workflow:** Writing synthesizable **Verilog HDL** in VS Code, verifying timing diagrams in **GTKWave**, designing schematics in **KiCad**, and prototyping on **Tang Nano 9K FPGA** hardware.
 - 🚀 **Next Up:** Architecting a **32-bit Processor on FPGA** (Verilog + custom Assembly hex programs) and expanding into **C/C++** systems design.
 
+<!-- 1. Animated Coding Developer Illustration -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="380" alt="Coding Animation" />
+</div>
+
 <br/>
 
 <img src="https://img.shields.io/badge/🌐_CONNECT_WITH_ME-0F172A?style=for-the-badge" alt="Connect With Me" />
-<p align="center">
-<a href="https://instagram.com/anubhavx30">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/anubhav-558b8b3a2">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://twitter.com/AnubhavSin13488">
-<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-</a>
-</p>
----
 
-## 🐍 Contribution Snake
+<!-- PASTE YOUR EXISTING CONNECT WITH ME BADGES HERE -->
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Anubhav-30/Anubhav-30/output/github-contribution-grid-snake.svg" />
-</p>
+<br/>
 
----
+<!-- PASTE YOUR EXISTING CONTRIBUTION SNAKE CODE HERE -->
+
+<br/>
+
+<!-- 2. Animated Pulse / Waveform Divider -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Animated Divider" />
+</div>
 
 <br/>
 
@@ -119,7 +117,7 @@
   </tr>
 </table>
 
-<!-- 4. Click-to-Expand Interactive Drawer -->
+<!-- Click-to-Expand Interactive Drawer -->
 <details>
   <summary><b>📂 Click to expand: Core RTL & Digital Logic Archive</b></summary>
   <br/>
@@ -129,11 +127,6 @@
     <li><b>Sequential Building Blocks:</b> Parameterized SR, JK, D, and T Flip-Flops, counters, and shift registers.</li>
   </ul>
 </details>
-
-<br/>
-
-<!-- 5. Animated Wave Section Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:0284C7,100:0F172A&height=4" width="100%" />
 
 <br/>
 
@@ -147,9 +140,12 @@
 
 <br/>
 
-<!-- PASTE YOUR EXISTING CONTRIBUTION SNAKE CODE HERE -->
+<!-- 3. Animated Flying Rocket / Tech Scene -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="350" alt="Animated Scene" />
+</div>
 
 <br/>
 
-<!-- 6. Matching Animated Waving Footer -->
+<!-- Matching Animated Waving Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=110&section=footer" width="100%" />
