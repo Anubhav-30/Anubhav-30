@@ -23,22 +23,27 @@
 
 <img src="https://img.shields.io/badge/⚡_ABOUT_ME-0F172A?style=for-the-badge" alt="About Me" />
 
-<!-- Animated Terminal Status Ticker -->
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3000&pause=1200&color=38BDF8&background=0F172A&center=false&vCenter=true&width=680&height=36&lines=+%E2%9A%A1+Currently+Building%3A+32-Bit+Processor+on+FPGA+(Verilog+%2B+ASM);+%F0%9F%94%AC+Simulating%3A+RTL+Testbenches+%26+Interactive+3D+Hardware+Twins;+%F0%9F%9B%A0%EF%B8%8F+Workflow%3A+VS+Code+%E2%86%92+GTKWave+%E2%86%92+KiCad+%E2%86%92+Tang+Nano+9K" alt="Live Status Ticker" />
-</p>
-
-> **`module anubhav_profile (input clk, input curiosity, output [1:0] focus);`**  
-> `// ECE (VLSI Specialization) @ NMIT Bangalore — RTL Design + FPGA + Embedded C/C++`
-
-- 🔬 **Hardware + 3D Twin Philosophy:** I pair physical circuits and RTL modules with interactive browser-based 3D simulations so anyone can inspect waveforms, fault states, and hardware behavior live.
-- 🛠️ **Core Workflow:** Writing synthesizable **Verilog HDL** in VS Code, verifying timing diagrams in **GTKWave**, designing schematics in **KiCad**, and prototyping on **Tang Nano 9K FPGA** hardware.
-- 🚀 **Next Up:** Architecting a **32-bit Processor on FPGA** (Verilog + custom Assembly hex programs) and expanding into **C/C++** systems design.
-
-<!-- 1. Animated Coding Developer Illustration -->
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="380" alt="Coding Animation" />
-</div>
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <p>
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=3000&pause=1200&color=38BDF8&background=0F172A&center=false&vCenter=true&width=520&height=34&lines=+%E2%9A%A1+Currently+Building%3A+32-Bit+Processor+on+FPGA;+%F0%9F%94%AC+Simulating%3A+RTL+Testbenches+%26+3D+Hardware+Twins;+%F0%9F%9B%A0%EF%B8%8F+Workflow%3A+VS+Code+%E2%86%92+GTKWave+%E2%86%92+KiCad+%E2%86%92+FPGA" alt="Live Status Ticker" />
+      </p>
+      <blockquote>
+        <b><code>module anubhav_profile (input clk, input curiosity, output [1:0] focus);</code></b><br/>
+        <code>// ECE (VLSI Specialization) @ NMIT Bangalore — RTL Design + FPGA + Embedded C/C++</code>
+      </blockquote>
+      <ul>
+        <li>🔬 <b>Hardware + 3D Twin Philosophy:</b> I pair physical circuits and RTL modules with interactive browser-based 3D simulations so anyone can inspect waveforms, fault states, and hardware behavior live.</li>
+        <li>🛠️ <b>Core Workflow:</b> Writing synthesizable <b>Verilog HDL</b> in VS Code, verifying timing diagrams in <b>GTKWave</b>, designing schematics in <b>KiCad</b>, and prototyping on <b>Tang Nano 9K FPGA</b> hardware.</li>
+        <li>🚀 <b>Next Up:</b> Architecting a <b>32-bit Processor on FPGA</b> (Verilog + custom Assembly hex programs) and expanding into <b>C/C++</b> systems design.</li>
+      </ul>
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="320" alt="Coding Animation" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
