@@ -93,7 +93,7 @@
       <h3><font color="#38BDF8">🔍 FPGA PCB Defect Detection</font></h3>
       <p><font color="#E2E8F0">Automated optical inspection prototype using a <b>Tang Nano 9K FPGA</b> and <b>OV7670 camera</b> to detect and highlight misaligned or missing PCB components.</font></p>
       <p>
-        <a href="https://anubhav-30pcb-detect.tiiny.site/">
+        <a href="https://ubiquitous-sfogliatella-6075e0.netlify.app//">
           <img src="https://img.shields.io/badge/▶_Live_3D_Simulation-0284C7?style=for-the-badge" alt="3D Sim" />
         </a>
         <a href="https://github.com/Anubhav-30/PCB_defect-detection-FPGA-">
