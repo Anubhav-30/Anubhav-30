@@ -54,6 +54,14 @@
 
 ---
 
+## 🐍 Contribution Snake
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Anubhav-30/Anubhav-30/output/github-contribution-grid-snake.svg" />
+</p>
+
+---
+
 ### 🚀 Featured Interactive Work
 
 <table>
