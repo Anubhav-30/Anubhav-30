@@ -49,8 +49,17 @@
 
 <img src="https://img.shields.io/badge/🌐_CONNECT_WITH_ME-0F172A?style=for-the-badge" alt="Connect With Me" />
 
-<!-- PASTE YOUR EXISTING CONNECT WITH ME BADGES HERE -->
-
+<p align="center">
+<a href="https://instagram.com/anubhavx30">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/anubhav-558b8b3a2">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://twitter.com/AnubhavSin13488">
+<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
+</a>
+</p>
 <br/>
 
 <!-- PASTE YOUR EXISTING CONTRIBUTION SNAKE CODE HERE -->
