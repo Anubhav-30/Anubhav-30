@@ -1,31 +1,32 @@
+<!-- 1. Animated Waving Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=180&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Anubhav&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Designing%20digital%20logic%20today%2C%20building%20silicon%20tomorrow.&descSize=16&descAlignY=60&descColor=E0F2FE" width="100%" />
+
 <div align="center">
-  <h1>Hi 👋, I'm <b>Anubhav</b></h1>
+  <!-- 2. High-Contrast Dynamic Typing Subtitle -->
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=0284C7&center=true&vCenter=true&width=800&lines=ECE+(VLSI)+Undergrad+%40+NMIT+Bangalore;Designing+RTL+Logic+%26+FPGA+Prototypes;Pairing+Hardware+with+Interactive+3D+Sims" alt="Typing Subtitle" />
 
-  <!-- Dynamic Typing Subtitle -->
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&lines=ECE+(VLSI)+Undergrad+%40+NMIT+Bangalore;Designing+RTL+Logic+%26+FPGA+Prototypes;Pairing+Hardware+with+Interactive+3D+Sims" alt="Typing Subtitle" />
-
-  <p align="center">
-    <i>"Designing digital logic today, building silicon tomorrow."</i>
-  </p>
+  <br/>
 
   <!-- Compact College Affiliation Card -->
   <table>
     <tr>
-      <td align="center" width="150" bgcolor="#FFFFFF">
-        <img src="./assets/nmit-logo.png" width="130" alt="NMIT Bangalore Logo" />
-      </td>
-      <td align="left">
-        <b>Currently Studying At</b><br/>
-        <b>Nitte Meenakshi Institute of Technology (NMIT), Bangalore</b><br/>
-        <sub>B.E. in Electronics & Communication Engineering (VLSI Specialization) • 3rd Semester</sub>
+      <td align="center" bgcolor="#0F172A">
+        <font color="#FFFFFF"><b>Currently Studying At</b></font><br/>
+        <font color="#38BDF8"><b>Nitte Meenakshi Institute of Technology (NMIT), Bangalore</b></font><br/>
+        <font color="#CBD5E1"><sub>B.Tech in Electronics Engineering (VLSI Specialization) • Second Year</sub></font>
       </td>
     </tr>
   </table>
 </div>
 
----
+<br/>
 
-### ⚡ About Me
+<img src="https://img.shields.io/badge/⚡_ABOUT_ME-0F172A?style=for-the-badge" alt="About Me" />
+
+<!-- 3. Animated Terminal Status Ticker -->
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3000&pause=1200&color=38BDF8&background=0F172A&center=false&vCenter=true&width=680&height=36&lines=+%E2%9A%A1+Currently+Building%3A+32-Bit+Processor+on+FPGA+(Verilog+%2B+ASM);+%F0%9F%94%AC+Simulating%3A+RTL+Testbenches+%26+Interactive+3D+Hardware+Twins;+%F0%9F%9B%A0%EF%B8%8F+Workflow%3A+VS+Code+%E2%86%92+GTKWave+%E2%86%92+KiCad+%E2%86%92+Tang+Nano+9K" alt="Live Status Ticker" />
+</p>
 
 > **`module anubhav_profile (input clk, input curiosity, output [1:0] focus);`**  
 > `// ECE (VLSI Specialization) @ NMIT Bangalore — RTL Design + FPGA + Embedded C/C++`
@@ -34,72 +35,73 @@
 - 🛠️ **Core Workflow:** Writing synthesizable **Verilog HDL** in VS Code, verifying timing diagrams in **GTKWave**, designing schematics in **KiCad**, and prototyping on **Tang Nano 9K FPGA** hardware.
 - 🚀 **Next Up:** Architecting a **32-bit Processor on FPGA** (Verilog + custom Assembly hex programs) and expanding into **C/C++** systems design.
 
----
+<br/>
 
-### 🌐 Connect With Me
+<img src="https://img.shields.io/badge/🌐_CONNECT_WITH_ME-0F172A?style=for-the-badge" alt="Connect With Me" />
 
 <!-- PASTE YOUR EXISTING CONNECT WITH ME BADGES HERE -->
 
----
+<br/>
 
-### 🚀 Featured Interactive Work
+<img src="https://img.shields.io/badge/🚀_FEATURED_INTERACTIVE_WORK-0F172A?style=for-the-badge" alt="Featured Work" />
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🔍 FPGA PCB Defect Detection</h3>
-      <p>Automated optical inspection prototype using a <b>Tang Nano 9K FPGA</b> and <b>OV7670 camera</b> to detect and highlight misaligned or missing PCB components.</p>
+    <td width="50%" valign="top" bgcolor="#0F172A">
+      <h3><font color="#38BDF8">🔍 FPGA PCB Defect Detection</font></h3>
+      <p><font color="#E2E8F0">Automated optical inspection prototype using a <b>Tang Nano 9K FPGA</b> and <b>OV7670 camera</b> to detect and highlight misaligned or missing PCB components.</font></p>
       <p>
         <a href="https://anubhav-30pcb-detect.tiiny.site/">
-          <img src="https://img.shields.io/badge/▶_Live_3D_Simulation-00B4D8?style=for-the-badge" alt="3D Sim" />
+          <img src="https://img.shields.io/badge/▶_Live_3D_Simulation-0284C7?style=for-the-badge" alt="3D Sim" />
         </a>
         <a href="https://github.com/Anubhav-30/PCB_defect-detection-FPGA-o">
           <img src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&logo=github" alt="Repo" />
         </a>
       </p>
-      <sub><b>Stack:</b> Verilog HDL • Tang Nano 9K • OV7670 • CST Constraints</sub>
+      <font color="#94A3B8"><sub><b>Stack:</b> Verilog HDL • Tang Nano 9K • OV7670 • CST Constraints</sub></font>
     </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Voltage Spike Detector & Call Alert</h3>
-      <p>Hardware fault-protection circuit with custom <b>KiCad schematics</b>, peak voltage spike detection, and automated call alerts during over-voltage events.</p>
+    <td width="50%" valign="top" bgcolor="#0F172A">
+      <h3><font color="#38BDF8">⚡ Voltage Spike Detector & Call Alert</font></h3>
+      <p><font color="#E2E8F0">Hardware fault-protection circuit with custom <b>KiCad schematics</b>, peak voltage spike detection, and automated call alerts during over-voltage events.</font></p>
       <p>
         <a href="https://inspiring-daffodil-416b28.netlify.app/">
-          <img src="https://img.shields.io/badge/▶_Interactive_Sim-00B4D8?style=for-the-badge" alt="3D Sim" />
+          <img src="https://img.shields.io/badge/▶_Interactive_Sim-0284C7?style=for-the-badge" alt="3D Sim" />
         </a>
         <a href="https://github.com/Anubhav-30?tab=repositories">
           <img src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&logo=github" alt="Repo" />
         </a>
       </p>
-      <sub><b>Stack:</b> KiCad • Analog/Digital Sensing • Hardware Prototype</sub>
+      <font color="#94A3B8"><sub><b>Stack:</b> KiCad • Analog/Digital Sensing • Hardware Prototype</sub></font>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🏠 Smart Home Energy Monitor (3D)</h3>
-      <p><b>C++17</b> OOP appliance energy-monitoring engine paired with a live 3D house visualization colored by real-time power load.</p>
+    <td width="50%" valign="top" bgcolor="#0F172A">
+      <h3><font color="#38BDF8">🏠 Smart Home Energy Monitor (3D)</font></h3>
+      <p><font color="#E2E8F0"><b>C++17</b> OOP appliance energy-monitoring engine paired with a live 3D house visualization colored by real-time power load.</font></p>
       <p>
         <a href="https://exquisite-blini-cf011e.netlify.app/">
-          <img src="https://img.shields.io/badge/▶_3D_House_Sim-00B4D8?style=for-the-badge" alt="3D Sim" />
+          <img src="https://img.shields.io/badge/▶_3D_House_Sim-0284C7?style=for-the-badge" alt="3D Sim" />
         </a>
         <a href="https://github.com/Anubhav-30/Smart-home-Energy-OOP-sim">
           <img src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&logo=github" alt="Repo" />
         </a>
       </p>
-      <sub><b>Stack:</b> C++17 • OOP Telemetry • 3D Web Visualization</sub>
+      <font color="#94A3B8"><sub><b>Stack:</b> C++17 • OOP Telemetry • 3D Web Visualization</sub></font>
     </td>
-    <td width="50%" valign="top">
-      <h3>🚦 RTL FSM Design & Verification Suite</h3>
-      <p>Synthesizable finite-state machines including a multi-phase <b>Traffic Light Controller</b> and <b>Smart Parking Spot Allotter</b> verified with self-checking testbenches.</p>
+    <td width="50%" valign="top" bgcolor="#0F172A">
+      <h3><font color="#38BDF8">🚦 RTL FSM Design & Verification Suite</font></h3>
+      <p><font color="#E2E8F0">Synthesizable finite-state machines including a multi-phase <b>Traffic Light Controller</b> and <b>Smart Parking Spot Allotter</b> verified with self-checking testbenches.</font></p>
       <p>
         <a href="https://github.com/Anubhav-30?tab=repositories">
           <img src="https://img.shields.io/badge/Explore_Verilog_Repos-1E293B?style=for-the-badge&logo=github" alt="Repo" />
         </a>
       </p>
-      <sub><b>Stack:</b> Verilog HDL • GTKWave • FSM Architecture</sub>
+      <font color="#94A3B8"><sub><b>Stack:</b> Verilog HDL • GTKWave • FSM Architecture</sub></font>
     </td>
   </tr>
 </table>
 
+<!-- 4. Click-to-Expand Interactive Drawer -->
 <details>
   <summary><b>📂 Click to expand: Core RTL & Digital Logic Archive</b></summary>
   <br/>
@@ -110,9 +112,14 @@
   </ul>
 </details>
 
----
+<br/>
 
-### 🛠️ Engineering Stack
+<!-- 5. Animated Wave Section Divider -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:0284C7,100:0F172A&height=4" width="100%" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/🛠️_ENGINEERING_STACK-0F172A?style=for-the-badge" alt="Engineering Stack" />
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
@@ -122,5 +129,9 @@
 
 <br/>
 
-<!-- Animated Wave Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:00B4D8&height=110&section=footer" width="100%" />
+<!-- PASTE YOUR EXISTING CONTRIBUTION SNAKE CODE HERE -->
+
+<br/>
+
+<!-- 6. Matching Animated Waving Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0284C7&height=110&section=footer" width="100%" />
