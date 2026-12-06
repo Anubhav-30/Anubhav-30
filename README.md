@@ -96,7 +96,7 @@
         <a href="https://anubhav-30pcb-detect.tiiny.site/">
           <img src="https://img.shields.io/badge/▶_Live_3D_Simulation-0284C7?style=for-the-badge" alt="3D Sim" />
         </a>
-        <a href="https://github.com/Anubhav-30/PCB_defect-detection-FPGA-o">
+        <a href="https://github.com/Anubhav-30/voltage-spike-surge-protector-fpga">
           <img src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&logo=github" alt="Repo" />
         </a>
       </p>
@@ -109,7 +109,7 @@
         <a href="https://inspiring-daffodil-416b28.netlify.app/">
           <img src="https://img.shields.io/badge/▶_Interactive_Sim-0284C7?style=for-the-badge" alt="3D Sim" />
         </a>
-        <a href="https://github.com/Anubhav-30?tab=repositories">
+        <a href="https://github.com/Anubhav-30/voltage-spike-surge-protector-fpga">
           <img src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&logo=github" alt="Repo" />
         </a>
       </p>
