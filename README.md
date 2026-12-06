@@ -198,7 +198,7 @@
     </td>
     <td width="36%" align="center" valign="middle">
       <!-- Animated Circuit / Hardware Logic Illustration -->
-      <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="210" alt="Hardware & Circuit Animation" />
+     <img src="./assets/gtkwave-sim.svg" width="320" alt="Live GTKWave Digital Timing Diagram" />
     </td>
   </tr>
 </table>
