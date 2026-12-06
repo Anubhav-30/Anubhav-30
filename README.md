@@ -158,18 +158,50 @@
 
 <img src="https://img.shields.io/badge/🛠️_ENGINEERING_STACK-0F172A?style=for-the-badge" alt="Engineering Stack" />
 
-| Domain | Tools & Technologies |
-| :--- | :--- |
-| **HDL & Languages** | ![Verilog](https://img.shields.io/badge/Verilog_HDL-00599C?style=flat-square&logo=xilinx&logoColor=white) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-E34F26?style=flat-square) ![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
-| **EDA, FPGA & PCB** | ![Tang Nano 9K](https://img.shields.io/badge/Tang_Nano_9K_FPGA-0F172A?style=flat-square) ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white) ![GTKWave](https://img.shields.io/badge/GTKWave-2E7D32?style=flat-square) ![ModelSim](https://img.shields.io/badge/ModelSim-D97706?style=flat-square) ![Vivado](https://img.shields.io/badge/Vivado-B91C1C?style=flat-square) |
-| **Dev & Simulation** | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
-
-<br/>
-
-<!-- 3. Animated Flying Rocket / Tech Scene -->
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="350" alt="Animated Scene" />
-</div>
+<table>
+  <tr>
+    <td width="64%" valign="middle">
+      <table>
+        <tr>
+          <th align="left">Domain</th>
+          <th align="left">Tools & Technologies</th>
+        </tr>
+        <tr>
+          <td><b>HDL & Languages</b></td>
+          <td>
+            <img src="https://img.shields.io/badge/Verilog_HDL-00599C?style=flat-square&logo=xilinx&logoColor=white" alt="Verilog" />
+            <img src="https://img.shields.io/badge/SystemVerilog-E34F26?style=flat-square" alt="SystemVerilog" />
+            <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
+            <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
+          </td>
+        </tr>
+        <tr>
+          <td><b>EDA, FPGA & PCB</b></td>
+          <td>
+            <img src="https://img.shields.io/badge/Tang_Nano_9K_FPGA-0F172A?style=flat-square" alt="Tang Nano 9K" />
+            <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad" />
+            <img src="https://img.shields.io/badge/GTKWave-2E7D32?style=flat-square" alt="GTKWave" />
+            <img src="https://img.shields.io/badge/ModelSim-D97706?style=flat-square" alt="ModelSim" />
+            <img src="https://img.shields.io/badge/Vivado-B91C1C?style=flat-square" alt="Vivado" />
+          </td>
+        </tr>
+        <tr>
+          <td><b>Dev & Simulation</b></td>
+          <td>
+            <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+            <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+            <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+            <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td width="36%" align="center" valign="middle">
+      <!-- Animated Circuit / Hardware Logic Illustration -->
+      <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="210" alt="Hardware & Circuit Animation" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
