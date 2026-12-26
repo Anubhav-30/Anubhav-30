@@ -93,7 +93,7 @@
       <h3><font color="#38BDF8">🔍 FPGA PCB Defect Detection</font></h3>
       <p><font color="#E2E8F0">Automated optical inspection prototype using a <b>Tang Nano 9K FPGA</b> and <b>OV7670 camera</b> to detect and highlight misaligned or missing PCB components.</font></p>
       <p>
-        <a href="https://ubiquitous-sfogliatella-6075e0.netlify.app//">
+        <a href="https://gregarious-starlight-466e79.netlify.app/">
           <img src="https://img.shields.io/badge/▶_Live_3D_Simulation-0284C7?style=for-the-badge" alt="3D Sim" />
         </a>
         <a href="https://github.com/Anubhav-30/PCB_defect-detection-FPGA-">
@@ -106,7 +106,7 @@
       <h3><font color="#38BDF8">⚡ Voltage Spike Detector & Call Alert</font></h3>
       <p><font color="#E2E8F0">Hardware fault-protection circuit with custom <b>KiCad schematics</b>, peak voltage spike detection, and automated call alerts during over-voltage events.</font></p>
       <p>
-        <a href="https://inspiring-daffodil-416b28.netlify.app/">
+        <a href="https://magenta-sherbet-930015.netlify.app/">
           <img src="https://img.shields.io/badge/▶_Interactive_Sim-0284C7?style=for-the-badge" alt="3D Sim" />
         </a>
         <a href="https://github.com/Anubhav-30/voltage-spike-surge-protector-fpga">
