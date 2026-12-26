@@ -134,10 +134,10 @@
       <h3><font color="#38BDF8">🚦 RTL FSM Design & Verification Suite</font></h3>
       <p><font color="#E2E8F0">Synthesizable finite-state machines including a multi-phase <b>Traffic Light Controller</b> and <b>Smart Parking Spot Allotter</b> verified with self-checking testbenches.</font></p>
       <p>
-        <a href="https://exquisite-blini-cf011e.netlify.app/">
+        <a href="https://peppy-fudge-1dca97.netlify.app//">
           <img src="https://img.shields.io/badge/▶_3D_Simulation-0284C7?style=for-the-badge" alt="3D Sim" />
         </a>
-        <a href="https://github.com/Anubhav-30/Smart-home-Energy-OOP-sim">
+        <a href="https://github.com/Anubhav-30/traffic-light-fsm-verilog">
           <img src="https://img.shields.io/badge/Source_Code-1E293B?style=for-the-badge&logo=github" alt="Repo" />
         </a>
       </p>
