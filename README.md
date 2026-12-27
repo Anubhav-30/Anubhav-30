@@ -69,7 +69,6 @@
 
 <br/>
 
-<img src="./assets/night-city.svg" alt="Night City Contribution Skyline" width="100%" />
 
 ## 🐍 Contribution Snake
 
