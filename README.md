@@ -93,8 +93,8 @@
       <h3>⚡ Voltage Spike Detector &amp; Call Alert</h3>
       <p>Hardware fault-protection circuit with custom KiCad schematics, peak voltage spike detection, and automated call alerts during over-voltage events.</p>
       <p>
-        <a href="https://inspiring-daffodil-416b28.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20INTERACTIVE%20SIM-0b69b8?style=for-the-badge" alt="Interactive Sim" /></a>
-        <a href="https://github.com/Anubhav-30/voltage-spike-surge-protector"><img src="https://img.shields.io/badge/SOURCE%20CODE-141b24?style=for-the-badge&logo=github" alt="Source Code" /></a>
+        <a href="https://magenta-sherbet-930015.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6_INTERACTIVE_SIM-007ec6?style=for-the-badge" alt="Interactive Sim" /></a>
+        <a href="https://github.com/Anubhav-30/voltage-spike-surge-protector-fpga"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> KiCad • Analog/Digital Sensing • Hardware Prototype</sub>
     </td>
@@ -102,8 +102,8 @@
       <h3>🔍 FPGA PCB Defect Detection</h3>
       <p>Automated optical inspection prototype using a Tang Nano 9K FPGA and OV7670 camera to detect and highlight misaligned or missing PCB components.</p>
       <p>
-        <a href="https://anubhav-30pcb-detect.tiiny.site/"><img src="https://img.shields.io/badge/%E2%96%B6%20LIVE%203D%20SIMULATION-0b69b8?style=for-the-badge" alt="Live 3D Simulation" /></a>
-        <a href="https://github.com/Anubhav-30/PCB_defect-detection-FPGA-o"><img src="https://img.shields.io/badge/SOURCE%20CODE-141b24?style=for-the-badge&logo=github" alt="Source Code" /></a>
+        <a href="https://gregarious-starlight-466e79.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_3D_SIMULATION-007ec6?style=for-the-badge" alt="Live 3D Simulation" /></a>
+        <a href="https://github.com/Anubhav-30/PCB_defect-detection-FPGA-"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> Verilog HDL • Tang Nano 9K • OV7670 • CST Constraints</sub>
     </td>
@@ -113,8 +113,8 @@
       <h3>🧠 4x4 Systolic Array AI Accelerator</h3>
       <p>Weight-stationary 4x4 MAC systolic array in Verilog with C++ co-simulation, GTKWave verification, and a 3D matrix-multiplication visualizer.</p>
       <p>
-        <a href="https://neon-biscotti-b9c1d2.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20LIVE%203D%20SIMULATION-0b69b8?style=for-the-badge" alt="Live 3D Simulation" /></a>
-        <a href="https://github.com/Anubhav-30/systolic-array-4x4-cosim"><img src="https://img.shields.io/badge/SOURCE%20CODE-141b24?style=for-the-badge&logo=github" alt="Source Code" /></a>
+        <a href="https://neon-biscotti-b9c1d2.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_3D_SIMULATION-007ec6?style=for-the-badge" alt="Live 3D Simulation" /></a>
+        <a href="https://github.com/Anubhav-30/systolic-array-4x4-cosim"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> Verilog HDL • C++ Co-Sim • GTKWave • Three.js</sub>
     </td>
@@ -122,8 +122,8 @@
       <h3>🏠 Smart Home Energy Monitor (3D)</h3>
       <p>C++17 OOP appliance energy-monitoring engine paired with a live 3D house visualization colored by real-time power load.</p>
       <p>
-        <a href="https://exquisite-blini-cf011e.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6%203D%20HOUSE%20SIM-0b69b8?style=for-the-badge" alt="3D House Sim" /></a>
-        <a href="https://github.com/Anubhav-30/Smart-home-Energy-OOP-sim"><img src="https://img.shields.io/badge/SOURCE%20CODE-141b24?style=for-the-badge&logo=github" alt="Source Code" /></a>
+        <a href="https://exquisite-blini-cf011e.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6_3D_HOUSE_SIM-007ec6?style=for-the-badge" alt="3D House Sim" /></a>
+        <a href="https://github.com/Anubhav-30/Smart-home-Energy-OOP-sim"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> C++17 • OOP Telemetry • 3D Web Visualization</sub>
     </td>
@@ -133,8 +133,8 @@
       <h3>🚦 RTL FSM Design &amp; Verification Suite</h3>
       <p>Synthesizable finite-state machines including a multi-phase Traffic Light Controller and Smart Parking Spot Allotter verified with self-checking testbenches.</p>
       <p>
-        <a href="https://github.com/Anubhav-30/traffic-light-fsm-verilog"><img src="https://img.shields.io/badge/%E2%96%B6%203D%20SIMULATION-0b69b8?style=for-the-badge" alt="3D Simulation" /></a>
-        <a href="https://github.com/Anubhav-30/traffic-light-fsm-verilog"><img src="https://img.shields.io/badge/SOURCE%20CODE-141b24?style=for-the-badge&logo=github" alt="Source Code" /></a>
+        <a href="https://github.com/Anubhav-30/traffic-light-fsm-verilog"><img src="https://img.shields.io/badge/%E2%96%B6_3D_SIMULATION-007ec6?style=for-the-badge" alt="3D Simulation" /></a>
+        <a href="https://github.com/Anubhav-30/traffic-light-fsm-verilog"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> Verilog HDL • GTKWave • FSM Architecture</sub>
     </td>
@@ -142,18 +142,6 @@
   </tr>
 </table>
 
-<!-- Click-to-Expand Interactive Drawer -->
-<details>
-  <summary><b>📂 Click to expand: Core RTL & Digital Logic Archive</b></summary>
-  <br/>
-  <ul>
-    <li><b>Synchronous FIFO Buffer:</b> Parameterized read/write pointer logic with full/empty flag generation and GTKWave waveform verification.</li>
-    <li><b>UART Tx/Rx Transceiver:</b> Baud-rate generator, frame serialization/deserialization, and testbench verification.</li>
-    <li><b>Sequential Building Blocks:</b> Parameterized SR, JK, D, and T Flip-Flops, counters, and shift registers.</li>
-  </ul>
-</details>
-
-<br/>
 
 <img src="https://img.shields.io/badge/🛠️_ENGINEERING_STACK-0F172A?style=for-the-badge" alt="Engineering Stack" />
 
