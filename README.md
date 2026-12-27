@@ -93,7 +93,7 @@
       <h3>⚡ Voltage Spike Detector &amp; Call Alert</h3>
       <p>Hardware fault-protection circuit with custom KiCad schematics, peak voltage spike detection, and automated call alerts during over-voltage events.</p>
       <p>
-        <a href="https://magenta-sherbet-930015.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6_INTERACTIVE_SIM-007ec6?style=for-the-badge" alt="Interactive Sim" /></a>
+        <a href="https://magenta-sherbet-930015.netlify.app/"><img src="https://img.shields.io/badge/LIVE_SIM-007ec6?style=for-the-badge" alt="Live Sim" /></a>
         <a href="https://github.com/Anubhav-30/voltage-spike-surge-protector-fpga"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> KiCad • Analog/Digital Sensing • Hardware Prototype</sub>
@@ -102,7 +102,7 @@
       <h3>🔍 FPGA PCB Defect Detection</h3>
       <p>Automated optical inspection prototype using a Tang Nano 9K FPGA and OV7670 camera to detect and highlight misaligned or missing PCB components.</p>
       <p>
-        <a href="https://gregarious-starlight-466e79.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_3D_SIMULATION-007ec6?style=for-the-badge" alt="Live 3D Simulation" /></a>
+        <a href="https://gregarious-starlight-466e79.netlify.app/"><img src="https://img.shields.io/badge/3D_SIMULATION-007ec6?style=for-the-badge" alt="3D Simulation" /></a>
         <a href="https://github.com/Anubhav-30/PCB_defect-detection-FPGA-"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> Verilog HDL • Tang Nano 9K • OV7670 • CST Constraints</sub>
@@ -113,7 +113,7 @@
       <h3>🧠 4x4 Systolic Array AI Accelerator</h3>
       <p>Weight-stationary 4x4 MAC systolic array in Verilog with C++ co-simulation, GTKWave verification, and a 3D matrix-multiplication visualizer.</p>
       <p>
-        <a href="https://neon-biscotti-b9c1d2.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6_LIVE_3D_SIMULATION-007ec6?style=for-the-badge" alt="Live 3D Simulation" /></a>
+        <a href="https://neon-biscotti-b9c1d2.netlify.app/"><img src="https://img.shields.io/badge/3D_SIMULATION-007ec6?style=for-the-badge" alt="3D Simulation" /></a>
         <a href="https://github.com/Anubhav-30/systolic-array-4x4-cosim"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> Verilog HDL • C++ Co-Sim • GTKWave • Three.js</sub>
@@ -122,7 +122,7 @@
       <h3>🏠 Smart Home Energy Monitor (3D)</h3>
       <p>C++17 OOP appliance energy-monitoring engine paired with a live 3D house visualization colored by real-time power load.</p>
       <p>
-        <a href="https://exquisite-blini-cf011e.netlify.app/"><img src="https://img.shields.io/badge/%E2%96%B6_3D_HOUSE_SIM-007ec6?style=for-the-badge" alt="3D House Sim" /></a>
+        <a href="https://exquisite-blini-cf011e.netlify.app/"><img src="https://img.shields.io/badge/3D_HOUSE_SIM-007ec6?style=for-the-badge" alt="3D House Sim" /></a>
         <a href="https://github.com/Anubhav-30/Smart-home-Energy-OOP-sim"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> C++17 • OOP Telemetry • 3D Web Visualization</sub>
@@ -133,7 +133,7 @@
       <h3>🚦 RTL FSM Design &amp; Verification Suite</h3>
       <p>Synthesizable finite-state machines including a multi-phase Traffic Light Controller and Smart Parking Spot Allotter verified with self-checking testbenches.</p>
       <p>
-        <a href="https://github.com/Anubhav-30/traffic-light-fsm-verilog"><img src="https://img.shields.io/badge/%E2%96%B6_3D_SIMULATION-007ec6?style=for-the-badge" alt="3D Simulation" /></a>
+        <a href="https://github.com/Anubhav-30/traffic-light-fsm-verilog"><img src="https://img.shields.io/badge/3D_SIMULATION-007ec6?style=for-the-badge" alt="3D Simulation" /></a>
         <a href="https://github.com/Anubhav-30/traffic-light-fsm-verilog"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> Verilog HDL • GTKWave • FSM Architecture</sub>
