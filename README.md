@@ -134,7 +134,7 @@
       <h3>🚦 RTL FSM Design &amp; Verification Suite</h3>
       <p>Synthesizable finite-state machines including a multi-phase Traffic Light Controller and Smart Parking Spot Allotter verified with self-checking testbenches.</p>
       <p>
-        <a href="https://github.com/Anubhav-30/traffic-light-fsm-verilog"><strong>▶ 3D Simulation</strong></a> &nbsp;|&nbsp;
+        <a href="https://peppy-fudge-1dca97.netlify.app/"><strong>▶ 3D Simulation</strong></a> &nbsp;|&nbsp;
         <a href="https://github.com/Anubhav-30/traffic-light-fsm-verilog"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code" /></a>
       </p>
       <sub><strong>Stack:</strong> Verilog HDL • GTKWave • FSM Architecture</sub>
